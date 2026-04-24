@@ -1,0 +1,4 @@
+﻿Processed 14 events
+Generated 5 findings
+CSV output: .\reports\findings.csv
+Report output: .\reports\incident_report.md

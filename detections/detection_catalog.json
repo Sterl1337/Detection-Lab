@@ -1,0 +1,26 @@
+{
+  "failed_login_spike": {
+    "title": "Repeated Failed Login Spike",
+    "severity": "medium",
+    "tactic": "Credential Access",
+    "technique": "Brute Force",
+    "technique_id": "T1110",
+    "description": "Multiple failed logon attempts from the same source to the same account inside a short time window."
+  },
+  "suspicious_powershell": {
+    "title": "Suspicious PowerShell Execution",
+    "severity": "high",
+    "tactic": "Execution",
+    "technique": "Command and Scripting Interpreter: PowerShell",
+    "technique_id": "T1059.001",
+    "description": "PowerShell command line contains indicators associated with encoded payloads, download cradles, or obfuscation."
+  },
+  "unusual_parent_child": {
+    "title": "Unusual Parent-Child Process Behavior",
+    "severity": "high",
+    "tactic": "Execution",
+    "technique": "Command and Scripting Interpreter",
+    "technique_id": "T1059",
+    "description": "Suspicious parent-child process relationship often associated with phishing, macro abuse, or script-based execution."
+  }
+}

@@ -1,0 +1,8 @@
+flowchart LR
+    A[Sample Security Logs] --> B[Python Parser]
+    B --> C[Normalization]
+    C --> D[Detection Logic]
+    D --> E[ATTACK Mapping]
+    E --> F[Findings CSV]
+    E --> G[Markdown Incident Report]
+    G --> H[Analyst Review]
